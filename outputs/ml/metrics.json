@@ -1,0 +1,44 @@
+{
+  "target": "is_academic_domain",
+  "n_rows": 10262,
+  "n_train": 8209,
+  "n_test": 2053,
+  "academic_pct": 69.85,
+  "features_used": [
+    "country_code",
+    "name",
+    "domain_count",
+    "web_page_count",
+    "name_length",
+    "word_count",
+    "has_state_province",
+    "website_is_https"
+  ],
+  "best_model": "LogisticRegression",
+  "best_params": {
+    "clf": "LogisticRegression",
+    "clf__C": 1,
+    "prep__text__max_features": 1000
+  },
+  "best_cv_f1": 0.9412,
+  "test": {
+    "accuracy": 0.9201,
+    "precision": 0.9296,
+    "recall": 0.9582,
+    "f1": 0.9437,
+    "roc_auc": 0.9595
+  },
+  "baseline_test": {
+    "accuracy": 0.6985,
+    "precision": 0.6985,
+    "recall": 1.0,
+    "f1": 0.8225,
+    "roc_auc": 0.5
+  },
+  "confusion_matrix": {
+    "tn": 515,
+    "fp": 104,
+    "fn": 60,
+    "tp": 1374
+  }
+}

@@ -1,0 +1,15 @@
+rank,model,settings,mean_cv_f1,std_cv_f1,mean_fit_seconds
+1,LogisticRegression,"clf__C=1, prep__text__max_features=1000",0.9412,0.0028,0.17
+2,LogisticRegression,"clf__C=1, prep__text__max_features=500",0.9406,0.0037,0.34
+3,LogisticRegression,"clf__C=10, prep__text__max_features=1000",0.9404,0.0029,0.18
+4,LogisticRegression,"clf__C=10, prep__text__max_features=500",0.9397,0.0031,0.17
+5,LogisticRegression,"clf__C=0.1, prep__text__max_features=1000",0.931,0.0029,0.28
+6,LogisticRegression,"clf__C=0.1, prep__text__max_features=500",0.9299,0.0028,0.26
+7,RandomForestClassifier,"clf__max_depth=20, clf__n_estimators=100, prep__text__max_features=500",0.9083,0.0056,0.58
+8,RandomForestClassifier,"clf__max_depth=20, clf__n_estimators=50, prep__text__max_features=500",0.9079,0.0056,0.45
+9,RandomForestClassifier,"clf__max_depth=20, clf__n_estimators=100, prep__text__max_features=1000",0.9047,0.0047,0.49
+10,RandomForestClassifier,"clf__max_depth=20, clf__n_estimators=50, prep__text__max_features=1000",0.9044,0.004,0.36
+11,RandomForestClassifier,"clf__max_depth=10, clf__n_estimators=100, prep__text__max_features=500",0.8712,0.004,0.47
+12,RandomForestClassifier,"clf__max_depth=10, clf__n_estimators=50, prep__text__max_features=500",0.8704,0.0045,0.32
+13,RandomForestClassifier,"clf__max_depth=10, clf__n_estimators=50, prep__text__max_features=1000",0.8629,0.0068,0.3
+14,RandomForestClassifier,"clf__max_depth=10, clf__n_estimators=100, prep__text__max_features=1000",0.8613,0.0045,0.43
